@@ -1,0 +1,128 @@
+___________________________________________________________________________________
+
+HOT_ATP PROJECT - SETUP AND USAGE INSTRUCTIONS
+
+
+
+
+This guide covers downloading the project files, setting up the `hot_atp` 
+
+Conda environment (Python 3.12, Windows-configured), and launching JupyterLab.
+
+
+
+___________________________________________________________________________________
+
+1. PREREQUISITES
+
+
+Before starting, ensure you have Conda installed on your Windows machine:
+
+- Install Miniconda or Anaconda: https://docs.conda.io/en/latest/miniconda.html
+
+
+
+___________________________________________________________________________________
+
+2. DOWNLOADING THE PROJECT FILES
+
+
+Option A: Download the Entire Project (.zip)
+
+1. Click the download/export option in your repository or code viewer and 
+
+   select "Download ZIP".
+
+2. Locate the downloaded .zip file, right-click it, and select "Extract All..." 
+
+   to unpack the project folder.
+
+
+
+Option B: Download Only the .yml File
+
+1. Open the environment `.yml` file in your viewer.
+
+2. Click the "Download" icon (or "Raw" and press Ctrl+S) to save the file 
+
+   directly into your project folder (e.g., `environment.yml`).
+
+
+
+___________________________________________________________________________________
+
+3. SETTING UP THE `hot_atp` ENVIRONMENT
+
+
+
+1. Open Anaconda Prompt (or Windows Terminal / PowerShell with Conda initialized).
+
+
+
+2. Navigate to the folder containing your extracted files and `.yml` file:
+
+   cd path\to\your\project-folder
+
+
+
+3. Create the Conda environment from the `.yml` file:
+
+   conda env create -f <filename>.yml
+
+   (Note: Replace `<filename>.yml` with the exact name of your yml file, 
+
+   such as `environment.yml` or `hot_atp.yml`.)
+
+
+
+4. Activate the newly created environment:
+
+   conda activate hot_atp
+
+
+
+_________________________________________________________________________________
+
+4. STARTING THE CODE (JUPYTERLAB / PYTHON)
+
+
+
+Once the `(hot_atp)` environment is active in your terminal:
+
+
+
+* To launch JupyterLab (included in your environment):
+
+  jupyter lab
+
+  (This will automatically open JupyterLab in your default web browser, where 
+
+  you can open and run `.ipynb` notebook files.)
+
+
+
+* To run a standalone Python script:
+
+  python <script_name>.py
+
+
+
+_________________________________________________________________________________
+
+5. TROUBLESHOOTING & COMMON COMMANDS
+
+
+
+- Operating System Note: This `.yml` file contains Windows-specific packages 
+
+  (such as `pywin32`, `winpty`, and `msvc` compilers). If you are on Mac or 
+
+  Linux, Conda may fail to resolve these specific build strings.
+
+- Updating an existing `hot_atp` environment if the `.yml` changes:
+
+  conda env update -f <filename>.yml --prune
+
+- Deactivating the environment when finished:
+
+  conda deactivate
