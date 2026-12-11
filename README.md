@@ -1,5 +1,7 @@
 # Temporal and Vertical Patterns in Microbial ATP at Station ALOHA
 
+** Please read the SETUP.txt file before downloading and running code **
+
 This project examines how microbial ATP concentrations vary vertically and temporally at Station ALOHA using the Hawaii Ocean Time series (HOT) data collection program. CTD pressure is used as a vertical measurement for depth, assuming 1 decibar is approximately 1 meter in depth. The ocean depth profiles are binned into five zone depths and statistically analyzed for significance between depth zones and ATP values. In addition, ATP data was binned into months and seasons to test statistical differences. Lastly, this project looks into particulate carbon, phaeopigments, and dissolved oxygen with their relationship with ATP.
 
 ### Data source
