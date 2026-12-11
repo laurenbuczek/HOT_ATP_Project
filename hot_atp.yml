@@ -204,4 +204,3 @@ dependencies:
       - statsmodels==0.15.0
       - wrapt==2.5.2
       - xyzservices==2026.9.1
-prefix: C:\Users\laure\anaconda3\envs\hot_atp
